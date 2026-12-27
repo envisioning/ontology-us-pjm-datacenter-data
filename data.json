@@ -1065,6 +1065,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "PJM has no quick market fix: the 2029/30 auction shortfall more than doubled to 16,313 MW as cleared supply fell 7 GW YoY at the $337.83/MW-day cap, and with the four-year price collar expiring before May 2027, closing the gap relies on stripping speculative load from forecasts, accelerating Cycle 1 (220 GW) studies, and pairing new data centers with dedicated supply or curtailment.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261223-pjm-shortfall-doubles-16gw",
+        "sig-20261223-pjm-supply-drops-7gw",
+        "sig-20261222-shapiro-collar-expires",
+        "sig-20260429-pjm-cycle1-220gw-queue"
+      ],
+      "flip_conditions": [
+        "FERC approves an extended price collar or mandatory load-forecast vetting that cuts PJM's projected 2030/31 deficit below 5 GW in the May 2027 auction.",
+        "Cycle 1 cluster studies convert >25 GW of gas and storage into financed construction before 2028, reversing the 7 GW annual supply contraction."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1077,6 +1090,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "FERC's rehearing order (197 FERC ¶ 61,193) locks in a durable legal pathway for behind-the-meter nuclear data centers via NITS, Firm, and Non-Firm Contract Demand services, but FERC's rejection of PJM's IRAS fast lane and deferral of Fast Energization leave near-term large-load energization and 50 MW BTMG netting unresolved into 2027.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261217-ferc-colocation-rehearing",
+        "sig-20261217-ferc-fast-energization-pending",
+        "sig-20261014-ferc-rejects-pjm-iras"
+      ],
+      "flip_conditions": [
+        "FERC approves PJM's Fast Energization and 50 MW BTMG netting tariff in H1 2027, creating a standardized federal pathway for bring-your-own-generation campuses.",
+        "Federal appellate courts overturn 197 FERC ¶ 61,193 on transmission cost-allocation grounds, freezing behind-the-meter nuclear co-location contracts."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1089,6 +1114,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Yes—at the margin: Loudoun's 7-1-1 one-year application pause, Phase 2 noise/water/substation rules, and Prince William County's 8-0 ban on by-right siting are already pushing incremental hyperscale demand to outer Virginia and adjacent PJM states, while four developer lawsuits put Loudoun's entitlement timetable into Virginia courts through 2027.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261119-loudoun-one-year-pause",
+        "sig-20261223-loudoun-fourth-lawsuit",
+        "sig-20261115-loudoun-phase2-restrictions",
+        "sig-20260925-pwc-ends-byright-eo22"
+      ],
+      "flip_conditions": [
+        "Virginia courts strike down Loudoun's 12-month pause as an unlawful moratorium, reopening legislative filings in Data Center Alley in 2027.",
+        "The 55M sq ft already in Loudoun's review pipeline absorbs hyperscale demand through 2029 without significant leasing migration out of Northern Virginia."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1101,6 +1139,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "GS-5 minimum demand commitments and Virginia SCC's mandatory Rider T-1 direct-connect CIAC meaningfully shield residential ratepayers from stranded substation costs, but Dominion's first base-rate hike since 1992, the $183.4B / 39.2 GW IRP, and uncapped post-2026 PJM capacity prices mean residential bill pressure will persist.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20260220-virginia-gs5-affordability",
+        "sig-20260918-va-scc-rider-t1-ciac",
+        "sig-20261015-dominion-2026-irp",
+        "sig-20261118-nova-3gw-voltage-fault"
+      ],
+      "flip_conditions": [
+        "Appellate courts overturn Virginia SCC's mandatory Rider T-1 CIAC order after Microsoft's appeal, shifting direct-connect transmission costs back onto general ratepayers.",
+        "Virginia's 2027 legislative accountability package ring-fences 100% of incremental IRP generation and transmission capex onto large-load rate classes."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1113,10 +1164,383 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Only partially in the late 2020s: the 835 MW Crane (TMI) 2027 restart, 890 MW Google-Constellation uprates, and 11.7 GW RRI fast-track provide real near-term firm MW, whereas the 960 MW Vistra-Amazon-X-energy SMR project is a 2030s asset—leaving a gap against PJM's 16.3 GW deficit unless gas turbines and storage in Cycle 1 clear quickly.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261006-constellation-google-nuclear",
+        "sig-20261221-vistra-amazon-smr",
+        "sig-20250501-pjm-rri-11gw",
+        "sig-20260603-ferc-waiver-crane-tmi"
+      ],
+      "flip_conditions": [
+        "More than half of the 11.7 GW RRI projects slip past 2029 due to gas-turbine, transformer, or permitting bottlenecks, widening the late-2020s reliability deficit.",
+        "Additional PJM nuclear restarts and uprates (>2 GW combined) secure FERC CIR waivers and NRC approvals before end-2027."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
+    {
+      "metric": "dominion_irp_capex",
+      "label": "Dominion 2026 IRP capital plan",
+      "group": "Dominion Virginia 2026 IRP capital plan",
+      "value": 183.4,
+      "status": "actual",
+      "unit": "billion USD",
+      "node_id": "pro-scc-irp-tariffs",
+      "as_of": "2026-10-15",
+      "source": "https://energynewsbeat.co/electrical-generation/dominions-plan-adds-39-gw-of-power-your-bill-adds-103-a-month/",
+      "visibility": "public"
+    },
+    {
+      "metric": "crane_nuclear_cirs_mw",
+      "label": "Crane / TMI Unit 1 CIR transfer",
+      "group": "Hyperscaler nuclear supply in PJM (MW)",
+      "value": 760,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-nuclear-sites",
+      "as_of": "2026-06-03",
+      "source": "https://www.utilitydive.com/news/constellation-three-mile-island-crane-nuclear-ferc-waiver/821836/",
+      "visibility": "public"
+    },
+    {
+      "metric": "google_constellation_nuclear",
+      "label": "Google-Constellation PJM nuclear uprates",
+      "group": "Hyperscaler nuclear supply in PJM (MW)",
+      "value": 890,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-nuclear-sites",
+      "as_of": "2026-10-06",
+      "source": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "vistra_amazon_smr",
+      "label": "Vistra-Amazon-X-energy PJM SMR project",
+      "group": "Hyperscaler nuclear supply in PJM (MW)",
+      "value": 960,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "off-colocated-power",
+      "as_of": "2026-12-21",
+      "source": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "visibility": "public"
+    },
+    {
+      "metric": "nova_dc_inventory_mw",
+      "label": "Northern Virginia data center inventory",
+      "group": "Northern Virginia data center capacity (MW)",
+      "value": 860.2,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-data-center-alley",
+      "as_of": "2018-12-31",
+      "source": "https://trerc.tamu.edu/wp-content/uploads/files/PDFs/NewsTalk/US_DataCenterTrends_CBRE_H22018.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "nova_dc_inventory_mw",
+      "label": "Northern Virginia data center inventory",
+      "group": "Northern Virginia data center capacity (MW)",
+      "value": 2132,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-data-center-alley",
+      "as_of": "2022-12-31",
+      "source": "https://www.cbre.com/insights/reports/global-data-center-trends-2023",
+      "visibility": "public"
+    },
+    {
+      "metric": "nova_dc_inventory_mw",
+      "label": "Northern Virginia data center inventory",
+      "group": "Northern Virginia data center capacity (MW)",
+      "value": 2930.1,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-data-center-alley",
+      "as_of": "2024-12-31",
+      "source": "https://www.cbre.com/press-releases/north-american-data-center-construction-hit-new-heights-in-2024-amid-surging-demand",
+      "visibility": "public"
+    },
+    {
+      "metric": "nova_dc_inventory_mw",
+      "label": "Northern Virginia data center inventory",
+      "group": "Northern Virginia data center capacity (MW)",
+      "value": 4039.6,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-data-center-alley",
+      "as_of": "2025-12-31",
+      "source": "https://www.cbre.com/press-releases/northern-virginia-extends-lead-as-largest-u-s-data-center-market-in-2025",
+      "visibility": "public"
+    },
+    {
+      "metric": "nova_dc_inventory_mw",
+      "label": "Northern Virginia data center inventory",
+      "group": "Northern Virginia data center capacity (MW)",
+      "value": 4496.5,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-data-center-alley",
+      "as_of": "2026-06-30",
+      "source": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 143579,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2015-07-28",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 152069,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2016-08-11",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 145434,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2017-07-19",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 150573,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2018-08-28",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 151302,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2019-07-19",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 144320,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2020-07-20",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 148433,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2021-08-24",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 147361,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2022-07-20",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 146799,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2023-07-27",
+      "source": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 152666,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2024-07-16",
+      "source": "https://insidelines.pjm.com/2024-year-in-review-pjm-operations-maintained-reliability/",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 156256,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2025-06-23",
+      "source": "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/summer-2025-peaks-and-5cps.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_summer_peak_mw",
+      "label": "PJM RTO actual summer peak load",
+      "group": "PJM annual summer peak load (MW)",
+      "value": 162569,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2026-07-02",
+      "source": "https://www.eia.gov/todayinenergy/detail.php?id=68305",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 136,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2015-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 59.37,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2016-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 120,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2017-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 164.77,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2018-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 100,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2019-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 76.53,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2020-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 140,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2021-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 50,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2022-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2022-2023/2022-2023-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_bra_price",
+      "label": "PJM RTO capacity price",
+      "group": "PJM capacity auction clearing price (USD/MW-day)",
+      "value": 34.13,
+      "status": "actual",
+      "unit": "USD/MW-day",
+      "node_id": "pro-bra-auction",
+      "as_of": "2023-06-01",
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2024-2025/2024-2025-base-residual-auction-report.ashx",
+      "visibility": "public"
+    },
     {
       "metric": "pjm_bra_price",
       "label": "PJM RTO capacity price",
@@ -1238,6 +1662,18 @@
       "visibility": "public"
     },
     {
+      "metric": "dominion_irp_capacity",
+      "label": "Dominion 2026 IRP planned additions",
+      "group": "PJM supply pipeline and cleared capacity (GW)",
+      "value": 39.2,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "res-dominion-fleet",
+      "as_of": "2026-10-15",
+      "source": "https://energynewsbeat.co/electrical-generation/dominions-plan-adds-39-gw-of-power-your-bill-adds-103-a-month/",
+      "visibility": "public"
+    },
+    {
       "metric": "pjm_cleared_ucap",
       "label": "PJM 2029/30 cleared UCAP",
       "group": "PJM supply pipeline and cleared capacity (GW)",
@@ -1250,34 +1686,10 @@
       "visibility": "public"
     },
     {
-      "metric": "pjm_cycle1_total_gw",
-      "label": "PJM Cycle 1 queue total",
-      "group": "PJM supply pipeline and cleared capacity (GW)",
-      "value": 220,
-      "status": "actual",
-      "unit": "GW",
-      "node_id": "pro-interconnection-queue",
-      "as_of": "2026-04-29",
-      "source": "https://www.utilitydive.com/news/pjm-interconnection-queue-gas-solar-nuclear/818824/",
-      "visibility": "public"
-    },
-    {
       "metric": "pjm_cycle1_gas_gw",
       "label": "PJM Cycle 1 gas projects",
       "group": "PJM supply pipeline and cleared capacity (GW)",
       "value": 106,
-      "status": "actual",
-      "unit": "GW",
-      "node_id": "pro-interconnection-queue",
-      "as_of": "2026-04-29",
-      "source": "https://www.utilitydive.com/news/pjm-interconnection-queue-gas-solar-nuclear/818824/",
-      "visibility": "public"
-    },
-    {
-      "metric": "pjm_cycle1_storage_gw",
-      "label": "PJM Cycle 1 storage projects",
-      "group": "PJM supply pipeline and cleared capacity (GW)",
-      "value": 67,
       "status": "actual",
       "unit": "GW",
       "node_id": "pro-interconnection-queue",
@@ -1298,63 +1710,159 @@
       "visibility": "public"
     },
     {
-      "metric": "dominion_irp_capacity",
-      "label": "Dominion 2026 IRP planned additions",
+      "metric": "pjm_cycle1_storage_gw",
+      "label": "PJM Cycle 1 storage projects",
       "group": "PJM supply pipeline and cleared capacity (GW)",
-      "value": 39.2,
+      "value": 67,
       "status": "actual",
       "unit": "GW",
-      "node_id": "res-dominion-fleet",
-      "as_of": "2026-10-15",
-      "source": "https://energynewsbeat.co/electrical-generation/dominions-plan-adds-39-gw-of-power-your-bill-adds-103-a-month/",
+      "node_id": "pro-interconnection-queue",
+      "as_of": "2026-04-29",
+      "source": "https://www.utilitydive.com/news/pjm-interconnection-queue-gas-solar-nuclear/818824/",
       "visibility": "public"
     },
     {
-      "metric": "crane_nuclear_cirs_mw",
-      "label": "Crane / TMI Unit 1 CIR transfer",
-      "group": "Hyperscaler nuclear supply in PJM (MW)",
-      "value": 760,
+      "metric": "pjm_cycle1_total_gw",
+      "label": "PJM Cycle 1 queue total",
+      "group": "PJM supply pipeline and cleared capacity (GW)",
+      "value": 220,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "res-nuclear-sites",
-      "as_of": "2026-06-03",
-      "source": "https://www.utilitydive.com/news/constellation-three-mile-island-crane-nuclear-ferc-waiver/821836/",
+      "unit": "GW",
+      "node_id": "pro-interconnection-queue",
+      "as_of": "2026-04-29",
+      "source": "https://www.utilitydive.com/news/pjm-interconnection-queue-gas-solar-nuclear/818824/",
       "visibility": "public"
     },
     {
-      "metric": "google_constellation_nuclear",
-      "label": "Google-Constellation PJM nuclear uprates",
-      "group": "Hyperscaler nuclear supply in PJM (MW)",
-      "value": 890,
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 776.093,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "res-nuclear-sites",
-      "as_of": "2026-10-06",
-      "source": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2015-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
       "visibility": "public"
     },
     {
-      "metric": "vistra_amazon_smr",
-      "label": "Vistra-Amazon-X-energy PJM SMR project",
-      "group": "Hyperscaler nuclear supply in PJM (MW)",
-      "value": 960,
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 778.269,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "off-colocated-power",
-      "as_of": "2026-12-21",
-      "source": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2016-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
       "visibility": "public"
     },
     {
-      "metric": "dominion_irp_capex",
-      "label": "Dominion 2026 IRP capital plan",
-      "group": "Dominion Virginia 2026 IRP capital plan",
-      "value": 183.4,
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 758.775,
       "status": "actual",
-      "unit": "billion USD",
-      "node_id": "pro-scc-irp-tariffs",
-      "as_of": "2026-10-15",
-      "source": "https://energynewsbeat.co/electrical-generation/dominions-plan-adds-39-gw-of-power-your-bill-adds-103-a-month/",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2017-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 791.094,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2018-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 771.929,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2019-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 742.987,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2020-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 767.425,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2021-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 778.624,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2022-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 755.053,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2023-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 784.182,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2024-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "pjm_annual_load_twh",
+      "label": "PJM annual total real-time electricity load",
+      "group": "PJM annual total real-time electricity load (TWh)",
+      "value": 810.894,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "dept-pjm-ops",
+      "as_of": "2025-12-31",
+      "source": "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec1.pdf",
       "visibility": "public"
     }
   ],
@@ -3334,7 +3842,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:31:25.283Z",
+  "built_at": "2026-12-26T19:21:28.599Z",
   "implications": [
     {
       "id": "imp-constellation-google-nuclear",
@@ -3413,6 +3921,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "FERC's rehearing order locks in a legal pathway for behind-the-meter nuclear data centers using Contract Demand transmission services, shifting utility opposition from blocking deals to rate-design litigation.",
+      "belief_delta": "Ends utility attempts to block behind-the-meter nuclear co-location outright, moving the battleground to Contract Demand rate design and cost allocation.",
       "changes": [
         {
           "node_id": "cap-btm-integration",
@@ -3434,6 +3943,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Deferral of PJM's Fast Energization and 50 MW BTMG netting proposal leaves near-term large-load energization timelines uncertain into 2027.",
+      "belief_delta": "Delays federal clarity on PJM's Fast Energization and 50 MW BTMG netting rules into 2027, prolonging connection-queue uncertainty for large loads.",
       "changes": [
         {
           "node_id": "pro-interconnection-queue",
@@ -3456,6 +3966,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Rejecting PJM's IRAS curtailment fast lane forces hyperscalers into fragmented state-by-state curtailment rules while the new 50 MW registry exposes speculative load queues.",
+      "belief_delta": "Closes PJM's federal IRAS curtailment fast lane on state-jurisdiction grounds, fragmenting large-load curtailment policy across individual PJM states.",
       "changes": [
         {
           "node_id": "off-large-load-service",
@@ -3500,6 +4011,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Four developer lawsuits challenging Loudoun's application pause and substation denials shift Data Center Alley entitlement battles into Virginia courts, extending project uncertainty through 2027.",
+      "belief_delta": "Shifts Northern Virginia siting friction from county zoning hearings into multi-party Virginia court litigation, extending Data Center Alley entitlement uncertainty through 2027.",
       "changes": [
         {
           "node_id": "pro-loudoun-zoning",
@@ -3522,6 +4034,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A one-year pause in Loudoun County freezes new legislative data center filings and pushes incremental hyperscale expansion into outer Virginia counties and adjacent PJM zones.",
+      "belief_delta": "Ends the era of continuous legislative approvals in Data Center Alley, forcing hyperscalers to weigh outer Virginia and secondary PJM states for new campuses.",
       "changes": [
         {
           "node_id": "res-data-center-alley",
@@ -3565,6 +4078,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 3 GW synchronous data center load drop from a single Northern Virginia fault highlights acute voltage ride-through instability, accelerating requirements for grid-forming inverters and campus microgrids.",
+      "belief_delta": "Elevates feeder stability to a bulk-grid emergency after a single Northern Virginia fault dropped 3 GW of data center load in seconds.",
       "changes": [
         {
           "node_id": "res-pjm-dispatch",
@@ -3630,6 +4144,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 16 GW capacity shortfall at the FERC price cap raises reliability risk across PJM and accelerates pressure to require new data centers to bring dedicated supply or accept curtailment.",
+      "belief_delta": "Accelerates the shift from passive grid interconnection to mandatory bring-your-own-capacity or curtailable service for new PJM data centers.",
       "changes": [
         {
           "node_id": "pro-bra-auction",
@@ -3699,6 +4214,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A reliability shortfall more than doubling from 6.8 GW to 16.3 GW proves price-cap signals alone cannot summon steel-in-the-ground fast enough to match AI load growth.",
+      "belief_delta": "Replaces expectations of gradual PJM reserve recovery with a sharp deterioration—the reliability gap more than doubled from 6.8 GW to 16.3 GW even at the price cap.",
       "changes": [
         {
           "node_id": "dept-resource-adequacy",
@@ -3720,6 +4236,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 7,000 MW drop in cleared supply underscores accelerating thermal retirements and ELCC derates, increasing urgency for demand response, storage, and distributed resources.",
+      "belief_delta": "Shows PJM's crisis is no longer just surging data center demand; cleared supply itself contracted by ~7,000 MW YoY due to thermal retirements and ELCC derates.",
       "changes": [
         {
           "node_id": "pro-bra-auction",
@@ -3786,6 +4303,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Expiration of PJM's four-year price cap after December 2026 leaves 67 million ratepayers exposed to uncapped capacity clearing prices in the May 2027 2030/31 auction unless rules change.",
+      "belief_delta": "Removes the four-year price ceiling that saved PJM ratepayers $47.7B, exposing 67 million customers to uncapped clearing prices in the May 2027 auction.",
       "changes": [
         {
           "node_id": "cus-ratepayers",
@@ -3831,6 +4349,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Revised Valley Link 765 kV corridors move a critical bulk-transfer backbone closer to SCC filing, but 4,000+ public comments signal prolonged routing and siting resistance.",
+      "belief_delta": "Advances a critical 765 kV central Virginia transfer backbone toward SCC filing, while 4,000+ public comments signal multi-year siting resistance ahead.",
       "changes": [
         {
           "node_id": "cap-tx-buildout",
@@ -3916,6 +4435,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Amazon's 960 MW Beaver Valley SMR partnership with Vistra and X-energy creates a commercial template for hyperscaler-backed firm nuclear additions in PJM during the 2030s.",
+      "belief_delta": "Upgrades hyperscaler SMRs from conceptual MoUs to a 960 MW Beaver Valley commercial template—while confirming SMRs solve 2030s, not late-2020s, deficits.",
       "changes": [
         {
           "node_id": "res-nuclear-sites",
@@ -3934,37 +4454,13 @@
   "audit": [],
   "gaps": {
     "org_id": "org:us-pjm-datacenter",
-    "checked_at": "2026-12-25T23:31:25.204Z",
+    "checked_at": "2026-12-26T19:21:28.501Z",
     "gaps": [
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "pjm_cycle1_total_gw",
-        "message": "Measure 'PJM Cycle 1 queue total' (pjm_cycle1_total_gw) is stale (> 14 days since 2026-04-29)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "pjm_cycle1_gas_gw",
-        "message": "Measure 'PJM Cycle 1 gas projects' (pjm_cycle1_gas_gw) is stale (> 14 days since 2026-04-29)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "pjm_cycle1_storage_gw",
-        "message": "Measure 'PJM Cycle 1 storage projects' (pjm_cycle1_storage_gw) is stale (> 14 days since 2026-04-29)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "pjm_cycle1_nuclear_gw",
-        "message": "Measure 'PJM Cycle 1 nuclear projects' (pjm_cycle1_nuclear_gw) is stale (> 14 days since 2026-04-29)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "dominion_irp_capacity",
-        "message": "Measure 'Dominion 2026 IRP planned additions' (dominion_irp_capacity) is stale (> 14 days since 2026-10-15)."
+        "entity_id": "dominion_irp_capex",
+        "message": "Measure 'Dominion 2026 IRP capital plan' (dominion_irp_capex) is stale (> 14 days since 2026-10-15)."
       },
       {
         "kind": "stale_measure",
@@ -3981,8 +4477,50 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "dominion_irp_capex",
-        "message": "Measure 'Dominion 2026 IRP capital plan' (dominion_irp_capex) is stale (> 14 days since 2026-10-15)."
+        "entity_id": "nova_dc_inventory_mw",
+        "message": "Measure 'Northern Virginia data center inventory' (nova_dc_inventory_mw) is stale (> 14 days since 2026-06-30)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_summer_peak_mw",
+        "message": "Measure 'PJM RTO actual summer peak load' (pjm_summer_peak_mw) is stale (> 14 days since 2026-07-02)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "dominion_irp_capacity",
+        "message": "Measure 'Dominion 2026 IRP planned additions' (dominion_irp_capacity) is stale (> 14 days since 2026-10-15)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_cycle1_gas_gw",
+        "message": "Measure 'PJM Cycle 1 gas projects' (pjm_cycle1_gas_gw) is stale (> 14 days since 2026-04-29)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_cycle1_nuclear_gw",
+        "message": "Measure 'PJM Cycle 1 nuclear projects' (pjm_cycle1_nuclear_gw) is stale (> 14 days since 2026-04-29)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_cycle1_storage_gw",
+        "message": "Measure 'PJM Cycle 1 storage projects' (pjm_cycle1_storage_gw) is stale (> 14 days since 2026-04-29)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_cycle1_total_gw",
+        "message": "Measure 'PJM Cycle 1 queue total' (pjm_cycle1_total_gw) is stale (> 14 days since 2026-04-29)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "pjm_annual_load_twh",
+        "message": "Measure 'PJM annual total real-time electricity load' (pjm_annual_load_twh) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3991,6 +4529,37 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Grids and compute",
+  "compare_peers": [
+    {
+      "slug": "netherlands-tennet",
+      "name": "TenneT",
+      "country": "Netherlands",
+      "href": "/compare/us-pjm-datacenter/netherlands-tennet",
+      "brief_href": "/compare/us-pjm-datacenter/netherlands-tennet/brief"
+    },
+    {
+      "slug": "netherlands-datacenter",
+      "name": "Microsoft Middenmeer Data Center",
+      "country": "Netherlands",
+      "href": "/compare/us-pjm-datacenter/netherlands-datacenter",
+      "brief_href": "/compare/us-pjm-datacenter/netherlands-datacenter/brief"
+    },
+    {
+      "slug": "germany-frankfurt-dc",
+      "name": "Frankfurt FLAP-D Data Center & Grid",
+      "country": "Germany",
+      "href": "/compare/us-pjm-datacenter/germany-frankfurt-dc",
+      "brief_href": "/compare/us-pjm-datacenter/germany-frankfurt-dc/brief"
+    },
+    {
+      "slug": "uae-ai-compute",
+      "name": "UAE AI Compute & Power Buildout",
+      "country": "United Arab Emirates",
+      "href": "/compare/us-pjm-datacenter/uae-ai-compute",
+      "brief_href": "/compare/us-pjm-datacenter/uae-ai-compute/brief"
+    }
+  ],
   "research": {
     "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f": {
       "level": 8,
@@ -4207,6 +4776,18 @@
             "title": "With NREL technology, every home can be its own power plant"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
+        }
       ]
     },
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
@@ -4251,6 +4832,18 @@
             "url": "https://www.tdworld.com/grid-innovations/smart-grid/article/20955955/the-future-is-now",
             "title": "The Future Is Now"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
         }
       ]
     },
@@ -4715,6 +5308,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:long-duration-energy-storage-b0e96182-a84e-444c-9487-a4b5b8c0182a": {
@@ -4770,6 +5425,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -4814,6 +5531,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -5298,9 +6037,8 @@
         "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
       },
       "description": [
-        "Decentralized energy grids disperse power generation across numerous smaller sources like rooftop solar and local wind turbines, integrated into urban infrastructure. Electricity is produced close to where it's consumed and distributed via smart grids. These grids leverage IoT sensors, automated controls, and AI analytics for dynamic balancing of energy supply and demand, enhancing grid stability and renewable integration.",
-        "As of late 2026, residential solar systems commonly include battery storage for peak demand or nighttime use. Smart meters and home energy management systems empower consumers to monitor and adjust their electricity consumption in real-time. Furthermore, peer-to-peer energy trading platforms are enabling individuals to sell surplus energy to neighbours or back to the main grid, fostering local energy economies.",
-        "This approach addresses the growing energy demands and environmental concerns of urban areas. Decentralized systems reduce transmission losses and are inherently more resilient than centralized power plants, mitigating the risk of widespread outages and enhancing energy security. By facilitating the integration of renewable energy sources, these grids significantly contribute to environmental sustainability."
+        "A decentralised energy grid integrates distributed energy resources—such as rooftop photovoltaics, local battery storage, heat pumps, and bidirectional electric vehicles—into a coordinated, two-way power system. Software orchestration and smart inverters allow local clusters to balance supply and demand or island during central-grid disruptions.",
+        "Expanding rapidly across utilities, industrial campuses, and rural electrification projects, decentralised grids improve resilience and accelerate renewable integration. Key hurdles include interconnection queues, distribution-level visibility, cybersecurity of millions of endpoints, and regulatory reform."
       ],
       "history": [
         {
@@ -5691,6 +6429,18 @@
             "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        }
       ]
     },
     "tech:long-duration-energy-storage-1f0079ef-18ee-4e79-b9a3-696dd6185a43": {
@@ -5745,6 +6495,68 @@
             "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
             "title": "Pumped-storage hydroelectricity"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
         }
       ]
     },
