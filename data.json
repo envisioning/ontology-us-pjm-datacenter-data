@@ -4707,6 +4707,8 @@
         "caption": "It takes more when renewable power is abundant and eases off when supply is short, which helps stabilise the grid."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Control systems watch grid frequency, voltage and price signals and adjust production automatically. An aluminum smelter can briefly reduce the current to its electrolytic cells. A data center can move computing work to another time or place, or change how it runs its cooling.",
         "Flexible demand helps balance a grid with much wind and solar power, using more when supply is plentiful and less when it is short. The limit is the process itself: a plant can only shift as far and as long as its equipment and output allow."
       ],
@@ -4733,7 +4735,7 @@
         },
         {
           "level": 5,
-          "reached_on": "2005-07-28",
+          "reached_on": "2006",
           "event": "The EU CRISP project field test used PowerMatcher to steer flexible local installations and cut the imbalance of a portfolio with a wind farm by over 40%.",
           "confidence": "medium",
           "source": {
@@ -4773,6 +4775,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -4849,6 +4853,9 @@
         "caption": "Commands go out every few seconds to help grids absorb more renewable power, though deployments are still mainly pilots."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The control software reads live grid measurements, weather forecasts, market signals and data from small local resources such as rooftop solar. Reinforcement learning or model-predictive control, which plans ahead using a model of the grid, chooses the next actions. Commands then go every few seconds to batteries, adjustable loads, generators and the inverters that connect equipment to the grid.",
         "Its job is to head off congestion and voltage instability before they occur, so that a grid can absorb more variable renewable power. It can also keep a local microgrid running on its own when the wider grid is disturbed."
       ],
@@ -4903,6 +4910,8 @@
         "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Each turbine stands on a floating platform that the mooring lines hold in place. A spar platform stays upright as a long, weighted cylinder with a low center of gravity. A semi-submersible sits partly under water and relies on buoyancy and ballast, while a tension-leg platform is pulled down by taut moorings.",
         "Floating platforms let wind farms use deep water, where winds are often stronger and steadier. Each design also has to suit the ports that handle it and the vessels that install it."
       ],
@@ -4989,6 +4998,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -5055,6 +5066,8 @@
         "caption": "Distant wind and solar can reach demand centres with low losses, and grids that run out of step can share power."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Converter stations in an HVDC supergrid turn alternating current into direct current for the long haul, then back again for users. Overhead lines or submarine cables carry the power between stations. Voltage source converters control the power flow precisely and can join grids that run out of step with each other.",
         "The network is meant to bring wind, solar and hydro power to distant demand and to balance supply across regions. Its lines lose less energy over long distances than alternating current lines."
       ],
@@ -5186,6 +5199,8 @@
     "tech:advanced-reconductoring-e014557e-9738-582e-b438-ffce8809239b": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Crews take down the old conductors and string advanced ones, mostly on the same towers. Each new conductor has a stronger core, often made of a composite material. It can run hotter and carry more current without sagging as much as ordinary steel and aluminum wire.",
         "Reconductoring adds capacity along a route that already exists, which avoids finding a route for a new line. Other equipment bounds the gain: old towers may need replacement, and substations or nearby lines may be unable to take the extra power."
       ]
@@ -5198,6 +5213,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -5282,6 +5299,8 @@
         "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "A closed-loop circuit collects used process water from a mine or industrial plant. Thickening settles out solids, then ultrafiltration, reverse osmosis and ion exchange remove finer particles and dissolved substances. Sensors track acidity, dissolved solids and chemicals, so treatment adjusts automatically before the water goes back to work.",
         "Mines and heavy industry use these circuits to depend less on rivers or municipal supply, especially in dry areas. Reusing water, instead of discharging it after one pass, also lowers the risk tied to discharge permits."
       ],
@@ -5306,6 +5325,8 @@
         "caption": "In favorable weather, existing lines can carry up to 30% more power, which helps utilities defer upgrades."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "Sensors along the line track the temperature and sag of the conductor, the wire that carries the power. They also measure air temperature, wind and sunlight. Algorithms combine these readings with weather forecasts to calculate the ampacity, the highest current the line can safely carry. Grid operators use that figure when they dispatch power and manage congestion.",
         "A fixed rating assumes hot, still, sunny weather, while dynamic rating lets existing lines carry more when conditions cool them. This relieves bottlenecks without building new lines. The extra room depends on the weather, and other equipment connected to the line can cap how much of it is usable."
       ],
@@ -5397,6 +5418,8 @@
     "tech:gas-turbine-power-generation-1509e84f-773c-4a07-95f2-1deae665eaa0": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "A gas turbine joins a compressor, a combustion chamber and a turbine. The compressor pushes air into the chamber, where fuel burns. Hot gas then spins the turbine blades, which drive both the compressor and a generator. In a combined cycle plant, the hot exhaust also raises steam for a second turbine.",
         "These plants turn fuel into electricity, and the added steam cycle gets more output from that fuel than a gas turbine alone. Efficiency is bounded by the temperature difference the machine can use, so better performance depends on materials that withstand hotter gas."
       ],
@@ -5491,6 +5514,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -5572,6 +5597,8 @@
     "tech:grid-flexible-ai-computing-c593e0fd-d37f-5d24-abd3-c625a67e2c92": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
         "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
       ]
@@ -5584,6 +5611,8 @@
         "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
       },
       "description": [
+        "It works in real use, and early adopters use it: 1.5% of global total electricity consumption.",
+        "No record yet: Barriers.",
         "Inside a hyperscale AI data center, servers pair central processors with accelerators, such as graphics processing units, that handle the model calculations. Fast networks let thousands of these chips work together, while storage holds the data. Power equipment and backup supplies feed the machines, and cooling systems carry away their heat.",
         "The site concentrates enough computing to train large models and to answer requests from those already trained. Its densely packed chips turn large amounts of electricity into heat, so the computing it can hold depends on the power supplied and the heat removed."
       ],
@@ -5715,6 +5744,8 @@
     "tech:liquid-cooling-for-data-centers-7520c266-795f-4ae5-95a9-cc8ede19fce1": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
         "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
       ],
@@ -5734,6 +5765,8 @@
     "tech:nuclear-power-generation-e25cc949-3a71-49c2-b5e3-44d436091c31": {
       "level": 9,
       "description": [
+        "It is fully proven, and early adopters use it: 9% of global electricity generation.",
+        "No record yet: Dependencies.",
         "Inside the reactor, atoms of fuel, mostly uranium, split and keep a chain reaction going. The released heat produces steam, which drives turbines that generate electricity. Most designs use water to carry the heat away and to slow neutrons so that the atoms keep splitting.",
         "Reactors supply large amounts of steady, low-carbon electricity, raising steam from nuclear fission where most fossil fuel plants burn fuel. The built-in limit is waste: used fuel and other radioactive material must be safely isolated, for example deep underground."
       ],
@@ -5838,6 +5871,8 @@
         "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 7.1% of total global installed wind power capacity.",
+        "No record yet: Fiction.",
         "In shallower water, offshore wind turbines stand on fixed foundations, most often a monopile, a single steel cylinder driven into the sea floor. Deeper sites use floating platforms held by chains and anchors. A spar floats on a long ballasted column, while a semisubmersible spreads its buoyancy sideways. Cables carry the power to land.",
         "Offshore wind farms supply the onshore grid with power from large turbines placed at sea. Floating platforms open deeper water and can be assembled on shore and towed to the site. Fixed foundations are limited by water depth."
       ],
@@ -5914,6 +5949,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -6015,6 +6052,8 @@
     "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Raising the voltage lowers the losses in a power line. On a direct current link, a converter station uses solid-state switches called thyristors to turn alternating current into direct current. A second station near the users turns it back. Alternating current lines at ultra-high voltage help regional grids absorb and distribute that power.",
         "Such a grid moves large blocks of power from distant sources to the regions that use it. A voltage sag in the surrounding alternating current network can disrupt a converter and, in severe cases, set off a chain of failures ending in blackout."
       ],
@@ -6181,6 +6220,8 @@
         "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost.",
         "Inside the reactor, splitting atoms release heat that is turned into electricity. A factory makes the modules, which travel to the site for assembly. Most designs build on light-water reactor technology, which uses ordinary water. Many rely on passive safety, where natural effects such as circulating water cool the core without pumps.",
         "Small modular reactors let a site add generating capacity step by step, instead of building one large plant at once. They can also replace diesel power at remote mines and communities, supply heat to industry and help produce hydrogen."
       ],
@@ -6307,6 +6348,8 @@
         "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost.",
         "Inside the reactor, splitting atoms release heat that is turned into electricity. A factory makes the modules, which travel to the site for assembly. Most designs build on light-water reactor technology, which uses ordinary water. Many rely on passive safety, where natural effects such as circulating water cool the core without pumps.",
         "Small modular reactors let a site add generating capacity step by step, instead of building one large plant at once. They can also replace diesel power at remote mines and communities, supply heat to industry and help produce hydrogen."
       ],
@@ -6433,6 +6476,8 @@
         "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost.",
         "Inside the reactor, splitting atoms release heat that is turned into electricity. A factory makes the modules, which travel to the site for assembly. Most designs build on light-water reactor technology, which uses ordinary water. Many rely on passive safety, where natural effects such as circulating water cool the core without pumps.",
         "Small modular reactors let a site add generating capacity step by step, instead of building one large plant at once. They can also replace diesel power at remote mines and communities, supply heat to industry and help produce hydrogen."
       ],
@@ -6559,6 +6604,8 @@
         "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost.",
         "Inside the reactor, splitting atoms release heat that is turned into electricity. A factory makes the modules, which travel to the site for assembly. Most designs build on light-water reactor technology, which uses ordinary water. Many rely on passive safety, where natural effects such as circulating water cool the core without pumps.",
         "Small modular reactors let a site add generating capacity step by step, instead of building one large plant at once. They can also replace diesel power at remote mines and communities, supply heat to industry and help produce hydrogen."
       ],
@@ -6685,6 +6732,8 @@
         "caption": "With losses as low as 3% per thousand kilometres, gigawatts from remote renewable sites can reach distant population centres."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A converter station at the sending end turns alternating current from the grid into direct current at very high voltage. The line carries it across the distance, and a second station turns it back into alternating current. Raising the voltage reduces the energy lost to resistance along the way.",
         "Such links move large amounts of power from remote renewable sites to distant population centers, with lower losses than conventional alternating current lines. They can also connect grids that do not run in step with each other."
       ],
