@@ -5073,23 +5073,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1988-10-07",
-          "event": "Ooi files patent (priority 1988-10-07) for a PWM power transmission system: boost-type PWM HVDC stations with gate turn-off switches, including multi-terminal and radial DC networks. The patent reports no experimental data.",
+          "level": 3,
+          "reached_on": "1977",
+          "event": "J. Reeve, I. A. Rose and J. Carr report a central computer controller for a multi-terminal parallel HVDC system, developed on an AC/DC system simulator connected in real time to a minicomputer.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US4941079A/en",
-            "title": "US4941079A - Pulse width modulation power transmission system"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-04",
-          "event": "McGill paper describes a boost-type PWM voltage-source converter for HVDC and reports experimental results from 1-kVA lab models.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6737191",
-            "title": "Voltage angle lock loop control of the boost type PWM converter for HVDC application"
+            "url": "https://www.osti.gov/biblio/5127510",
+            "title": "Central computer controller for multiterminal hvdc transmission systems"
           }
         },
         {
@@ -5203,6 +5193,58 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Crews take down the old conductors and string advanced ones, mostly on the same towers. Each new conductor has a stronger core, often made of a composite material. It can run hotter and carry more current without sagging as much as ordinary steel and aluminum wire.",
         "Reconductoring adds capacity along a route that already exists, which avoids finding a route for a new line. Other equipment bounds the gain: old towers may need replacement, and substations or nearby lines may be unable to take the extra power."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971-12-09",
+          "event": "Reynolds Metals filed a patent on a steel-supported aluminium overhead conductor, pre-stressed so that the steel core carries most of the load.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/GB1413665A/en",
+            "title": "GB1413665A - Steel-supported aluminium overhead conductors"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2001",
+          "event": "3M's composite-core conductor was strung on a 115 kV transmission line at Xcel Energy's Riverside Plant in Minneapolis as a long-running field test.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.biospace.com/3m-company-completes-its-longest-known-running-accr-field-test",
+            "title": "3M Company Completes Its Longest Known Running ACCR Field Test"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2002-10",
+          "event": "Western Area Power Administration put a mile of 3M's composite-core conductor into service on its grid near Fargo, North Dakota.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.ornl.gov/news/transmission-three-times-efficiency",
+            "title": "Transmission - Three times the efficiency"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-08-16",
+          "event": "3M announced the first commercial sale of its composite-core conductor, to be installed by Xcel Energy on a Minnesota transmission line.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/878858",
+            "title": "Feature Story: 3M composite conductor"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2013-06-13",
+          "event": "T&D World reported that nearly 100 utilities had strung more than 22,000 km of CTC Global's composite-core ACCC conductor.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tdworld.com/overhead-transmission/article/20963146/conductor-launched-a-decade-ago-deployed-at-more-than-250-project-sites",
+            "title": "Conductor Launched a Decade Ago Deployed at More Than 250 Project Sites"
+          }
+        }
       ]
     },
     "tech:ai-demand-forecasting-load-prediction-9ec3be0c-1f71-4d6c-a903-ed24d8689cd7": {
@@ -5383,12 +5425,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2014-11",
-          "event": "Elia awarded Ampacimon a contract for real-time DLR sensors and forecast software for eight cross-border interconnectors. The project was operational in November 2014.",
+          "reached_on": "2000",
+          "event": "A trade article reported that several competing dynamic equipment rating systems were on the market, while utilities such as BC Hydro and Salt River Project ran EPRI's DTCR rating system on their lines and cables.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.tdworld.com/overhead-transmission/article/20969403/dynamic-ratings-increase-efficiency",
-            "title": "Dynamic Ratings Increase Efficiency"
+            "url": "https://go.gale.com/ps/i.do?asid=33ff10ef&id=GALE%7CA62793323&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1",
+            "title": "Dynamic Ratings Boost Transmission Margins"
           }
         }
       ],
@@ -5601,6 +5643,78 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
         "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2010-01",
+          "event": "Lawrence Berkeley National Laboratory set out how data centers could take part in automated demand response, with virtualization of IT equipment as the largest opportunity to reduce load.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://gridintegration.lbl.gov/publications/demand-response-and-open-automated",
+            "title": "Demand Response and Open Automated Demand Response Opportunities for Data Centers"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2011-03",
+          "event": "University of Massachusetts Amherst researchers presented Blink, which switches servers in a cluster between active and inactive states so that their power draw follows a limited, changing power supply.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sciweavers.org/node/330010",
+            "title": "Blink: managing server clusters on intermittent power"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2012-01-17",
+          "event": "UC Berkeley researchers reported a prototype computing cluster whose power use adapts, and studied a grid-aware scheduler for it using cluster traces and wind farm data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-13.html",
+            "title": "Design and Evaluation of an Energy Agile Computing Cluster"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-08",
+          "event": "Lawrence Berkeley National Laboratory reported field tests of demand response in California data centers, including IT load shedding and moving load between sites.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eta-publications.lbl.gov/publications/demand-response-opportunities-and",
+            "title": "Demand Response Opportunities and Enabling Technologies for Data Centers: Findings From Field Studies"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-10-04",
+          "event": "Google said it had developed and piloted a way to cut data center power during grid stress by shifting non-urgent computing tasks to other times and places.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption",
+            "title": "Using demand response to reduce data center power consumption"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024",
+          "event": "Google reduced the power demand of machine learning workloads during three grid events in a demonstration with Omaha Public Power District.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.latitudemedia.com/news/google-expands-demand-response-to-target-machine-learning-workloads/",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-08-04",
+          "event": "Google signed utility agreements with Indiana Michigan Power and the Tennessee Valley Authority to provide data center demand response by targeting machine learning workloads.",
+          "confidence": "high",
+          "source": {
+            "url": "https://blog.google/inside-google/infrastructure/how-were-making-data-centers-more-flexible-to-benefit-power-grids/",
+            "title": "How we’re making data centers more flexible to benefit power grids"
+          }
+        }
       ]
     },
     "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
@@ -5748,6 +5862,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
         "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1934",
+          "event": "Shiro Nukiyama published measurements of how much heat passes from hot metal into boiling water, the boiling behaviour that later liquid cooling of electronics draws on.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.intechopen.com/chapters/89015",
+            "title": "Chapter on boiling heat transfer citing Nukiyama (1934)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1949-04-13",
+          "event": "Albert D. Greene filed a patent for cooling electronic equipment by putting a dielectric liquid refrigerant in direct contact with its circuit elements, then condensing and reusing the vapour.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2643282",
+            "title": "US2643282A: Electronic equipment cooling means"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1963-02-06",
+          "event": "Ariel R. Davis filed a patent reporting that rectifiers cooled by a boiling non-conductive liquid ran for sustained periods at well above their rated current.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3270250",
+            "title": "US3270250A: Liquid vapor cooling of electrical components"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "At IBM's Advanced Computing System project, Bill Mooney built a precursor computer system with circuit boards in a fluorocarbon-liquid-cooled thermal module.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://mark.people.clemson.edu/acs_technical.html",
+            "title": "Technical Description of IBM ACS Project"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1976-03",
+          "event": "The first Cray-1 supercomputer, cooled by liquid Freon in pipes, was installed at Los Alamos Scientific Laboratory for a trial period.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cray-history.net/2021/07/28/serial-number-1/",
+            "title": "Serial Number 1 aka SN1"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1980-11-12",
+          "event": "IBM introduced the 3081 mainframe, whose processor chips sat in Thermal Conduction Modules fitted with water-cooled cold plates.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/IBM_308X",
+            "title": "IBM 308X"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1987",
+          "event": "A Datamation list of mainframe makers showed that companies using liquid cooling earned 92% of mainframe revenue.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.electronics-cooling.com/2005/08/liquid-cooling-is-back/",
+            "title": "Liquid Cooling is Back"
+          }
+        }
       ],
       "forecasts": [
         {
@@ -6120,12 +6306,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2007-06-21",
-          "event": "China Southern Power Grid ordered the ±800 kV, 5,000 MW Yunnan–Guangdong DC link from Siemens, a commercial contract worth over 300 million euros.",
-          "confidence": "high",
+          "reached_on": "2006-12-27",
+          "event": "State Grid Corporation of China signed main equipment contracts with six Chinese manufacturers for the 1,000 kV Jindongnan–Nanyang–Jingmen UHV AC demonstration line.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.tdworld.com/projects-progress/siemens-constructing-800-kv-dc-link-china-yunnan-guangzhou",
-            "title": "Siemens is Constructing a 800-kV DC Link in China from Yunnan to Guangzhou"
+            "url": "https://www.pinggao.com/content/details_793_1339.html",
+            "title": null
           }
         },
         {
